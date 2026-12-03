@@ -4,6 +4,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-07 16:18+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"Language-Team: German <https://weblate.hyperq.be/projects/forgotten-diamonds/"
+"dataevents_fr_special_fleshmakerxml/de/>\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4
 msgid ""
@@ -21,6 +28,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:10
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"STORAGE_CHECK_AUG_FR_FLESH_MAKER\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -36,6 +44,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:22
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"STORAGE_CHECK_AUG_FR_FLESH_MAKER\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -51,6 +60,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:34
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"STORAGE_CHECK_AUG_FR_FLESH_MAKER\"]/choice[3]/event/choice/text"
 msgstr "Fortfahren..."
@@ -66,6 +76,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:50
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"STORAGE_CHECK_AUG_FR_FLESH_MAKER\"]/choice[4]/event/choice/text"
 msgstr "Fortfahren..."
@@ -81,6 +92,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:64
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"STORAGE_CHECK_AUG_FR_FLESH_MAKER\"]/choice[5]/event/choice/text"
 msgstr "Fortfahren..."
@@ -101,6 +113,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:82
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"STORAGE_CHECK_AUG_FR_FLESH_MAKER\"]/choice[7]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -406,6 +419,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:342
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_SCAN\"]/choice[@req=\"FR_FLESHMAKER_GUNJERRY_LIST\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3396,6 +3410,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:2936
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_SCAN\"]/choice[220]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -3426,6 +3441,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:2968
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE\"]/choice[5]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -3441,6 +3457,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:2981
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Kazaaakplethkilik\"]/@name"
 msgstr "Kazaaakplethkilik"
@@ -3451,6 +3468,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:2987
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_kazaaak\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3470,6 +3488,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3001
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_haynes\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3489,6 +3508,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3015
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_mayeb\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3508,6 +3528,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3029
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_tyerel\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3527,6 +3548,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3043
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ivar\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3537,6 +3559,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3051
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_jerry\"]/event/crewMember[@name=\"Jerry\"]/@name"
 msgstr "Jerry"
@@ -3547,6 +3570,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3057
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_jerry\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3566,6 +3590,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3071
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_tully\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3576,6 +3601,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3079
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Devorak\"]/@name"
 msgstr "Devorak"
@@ -3586,6 +3612,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3085
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_devorak\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3596,6 +3623,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3093
+#, fuzzy
 msgid "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Turzil\"]/@name"
 msgstr "Turzil"
 
@@ -3605,6 +3633,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3099
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_turzil\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3625,6 +3654,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3113
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_shellalkali\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3646,6 +3676,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3127
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ooj\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3656,6 +3687,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3135
+#, fuzzy
 msgid "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Nights\"]/@name"
 msgstr "Nights"
 
@@ -3665,6 +3697,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3141
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_nights\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3675,6 +3708,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3149
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Slocknog\"]/@name"
 msgstr "Slocknog"
@@ -3685,6 +3719,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3155
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_slocknog\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3695,6 +3730,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3163
+#, fuzzy
 msgid "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Irwin\"]/@name"
 msgstr "Irwin"
 
@@ -3704,6 +3740,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3169
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_Irwin\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3714,6 +3751,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3177
+#, fuzzy
 msgid "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Alkram\"]/@name"
 msgstr "Alkram"
 
@@ -3723,6 +3761,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3183
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_alkram\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3733,6 +3772,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3191
+#, fuzzy
 msgid "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Tyrdeo\"]/@name"
 msgstr "Tyrdeo"
 
@@ -3742,6 +3782,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3197
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_tyrdeo\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3752,6 +3793,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3205
+#, fuzzy
 msgid "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Freddy\"]/@name"
 msgstr "Freddy"
 
@@ -3761,6 +3803,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3211
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_freddy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3771,6 +3814,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3219
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Dianesh\"]/@name"
 msgstr "Dianesh"
@@ -3781,6 +3825,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3225
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_dianesh\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3791,6 +3836,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3233
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Ariadne\"]/@name"
 msgstr "Ariadne"
@@ -3801,6 +3847,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3239
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ariadne\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3811,6 +3858,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3247
+#, fuzzy
 msgid "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Ruwen\"]/@name"
 msgstr "Ruwen"
 
@@ -3820,6 +3868,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3253
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ruwen\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3830,6 +3879,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3261
+#, fuzzy
 msgid "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Tuco\"]/@name"
 msgstr "Tuco"
 
@@ -3839,6 +3889,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3267
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_tuco\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3860,6 +3911,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3281
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_rockelder\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3881,6 +3933,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3295
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_beaconeater\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3901,6 +3954,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3309
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_anointed\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3921,6 +3975,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3323
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_dessius\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3941,6 +3996,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3337
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_vortigon\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3960,6 +4016,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3351
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_spiderqueen\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3970,6 +4027,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3359
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_sylvan\"]/event/crewMember[@name=\"Sylvan\"]/@name"
 msgstr "Sylvan"
@@ -3980,6 +4038,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3365
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_sylvan\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -3990,6 +4049,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3373
+#, fuzzy
 msgid "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Obyn\"]/@name"
 msgstr "Obyn"
 
@@ -3999,6 +4059,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3379
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_obyn\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4009,6 +4070,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3387
+#, fuzzy
 msgid "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Billy\"]/@name"
 msgstr "Billy"
 
@@ -4018,6 +4080,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3393
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_billy\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4028,6 +4091,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3401
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Guntput\"]/@name"
 msgstr "Guntput"
@@ -4038,6 +4102,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3407
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_guntput\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4048,6 +4113,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3415
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Metyunt\"]/@name"
 msgstr "Metyunt"
@@ -4058,6 +4124,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3421
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_metyunt\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4068,6 +4135,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3429
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Symbiote\"]/@name"
 msgstr "Symbiot"
@@ -4078,6 +4146,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3435
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_symbiote\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4098,6 +4167,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3449
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_tonysr\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4117,6 +4187,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3463
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_wither\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4132,6 +4203,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3477
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_crystalpony\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4151,6 +4223,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3491
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_vance\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4171,6 +4244,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3505
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_leah\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4191,6 +4265,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3519
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_mfkleah\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4210,6 +4285,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3533
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_cyra\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4229,6 +4305,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3547
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_thest\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4248,6 +4325,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3561
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_corby\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4268,6 +4346,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3575
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_wakeson\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4278,6 +4357,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3583
+#, fuzzy
 msgid "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Dylan\"]/@name"
 msgstr "Dylvan"
 
@@ -4287,6 +4367,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3589
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_dylan\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4306,6 +4387,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3603
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_pants\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4321,6 +4403,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3617
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_clansylvan\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4331,6 +4414,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3625
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_1dsylvan\"]/event/crewMember[@name=\"Sylvan\"]/@name"
 msgstr "Sylvan"
@@ -4341,6 +4425,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3631
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_1dsylvan\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4351,6 +4436,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3639
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_rebelsylvan\"]/event/crewMember[@name=\"Sylvan\"]/@name"
 msgstr "Sylvan"
@@ -4361,6 +4447,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3645
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_rebelsylvan\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4371,6 +4458,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3653
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_sanssylvan\"]/event/crewMember[@name=\"Sylvan\"]/@name"
 msgstr "Sylvan"
@@ -4381,6 +4469,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3659
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_sanssylvan\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4391,6 +4480,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3667
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_leahsylvan\"]/event/crewMember[@name=\"Sylvan\"]/@name"
 msgstr "Sylvan"
@@ -4401,6 +4491,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3673
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_leahsylvan\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4411,6 +4502,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3681
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ricksylvan\"]/event/crewMember[@name=\"Sylrick\"]/@name"
 msgstr "Sylrick"
@@ -4421,6 +4513,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3687
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ricksylvan\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4431,6 +4524,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3695
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_beanssylvan\"]/event/crewMember[@name=\"Sylrick\"]/@name"
 msgstr "Sylrick"
@@ -4441,6 +4535,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3701
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_beanssylvan\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4460,6 +4555,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3715
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_primesylvan\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4479,6 +4575,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3729
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_papyrusobyn\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4498,6 +4595,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3743
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_gozer\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4518,6 +4616,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3757
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_eleanor\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4537,6 +4636,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3771
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_psych\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4557,6 +4657,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3785
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_scoleri\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4567,6 +4668,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3793
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_slimer\"]/event/crewMember[@name=\"Slimer\"]/@name"
 msgstr "Slimer"
@@ -4577,6 +4679,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3799
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_slimer\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4596,6 +4699,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3813
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_vinz\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4615,6 +4719,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3827
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_zuul\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4625,6 +4730,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3835
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_gunjerry\"]/event/crewMember[@name=\"Jerry\"]/@name"
 msgstr "Jerry"
@@ -4635,6 +4741,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3841
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_gunjerry\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4645,6 +4752,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3849
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ponyjerry\"]/event/crewMember[@name=\"Jerry\"]/@name"
 msgstr "Jerry"
@@ -4655,6 +4763,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3855
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ponyjerry\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4670,6 +4779,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3869
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_orkid\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4680,6 +4790,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3877
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_crystaljerry\"]/event/crewMember[@name=\"Jerry\"]/@name"
 msgstr "Jerry"
@@ -4690,6 +4801,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3883
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_crystaljerry\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4700,6 +4812,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3891
+#, fuzzy
 msgid "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"G-Van\"]/@name"
 msgstr "G-Van"
 
@@ -4709,6 +4822,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3897
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_gmansylvan\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4719,6 +4833,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3905
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ellie\"]/event/crewMember[@name=\"Ellie\"]/@name"
 msgstr "Ellie"
@@ -4729,6 +4844,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3911
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ellie\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4739,6 +4855,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3919
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ellie_lv2\"]/event/crewMember[@name=\"Ellie\"]/@name"
 msgstr "Ellie"
@@ -4749,6 +4866,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3925
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ellie_lv2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4759,6 +4877,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3933
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ellie_lv3\"]/event/crewMember[@name=\"Ellie\"]/@name"
 msgstr "Ellie"
@@ -4769,6 +4888,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3939
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ellie_lv3\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4779,6 +4899,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3947
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ellie_lv4\"]/event/crewMember[@name=\"Ellie\"]/@name"
 msgstr "Ellie"
@@ -4789,6 +4910,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3953
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ellie_lv4\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4799,6 +4921,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3961
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ellie_lv5\"]/event/crewMember[@name=\"Ellie\"]/@name"
 msgstr "Ellie"
@@ -4809,6 +4932,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3967
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ellie_lv5\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4819,6 +4943,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3975
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ellie_lv6\"]/event/crewMember[@name=\"Ellie\"]/@name"
 msgstr "Ellie"
@@ -4829,6 +4954,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3981
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_ellie_lv6\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4849,6 +4975,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:3995
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_stephan\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4869,6 +4996,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4009
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_venomousspider\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4889,6 +5017,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4023
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_cyberpony\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4899,6 +5028,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4031
+#, fuzzy
 msgid "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Anurak\"]/@name"
 msgstr "Anurak"
 
@@ -4908,6 +5038,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4037
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_anurak\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4937,6 +5068,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4059
+#, fuzzy
 msgid "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Stefan\"]/@name"
 msgstr "Stefan"
 
@@ -4946,6 +5078,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4065
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_humanoid\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4965,6 +5098,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4079
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_towr\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -4985,6 +5119,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4093
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_thing\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5005,6 +5140,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4107
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_weakthing\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5024,6 +5160,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4121
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_gnome\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5034,6 +5171,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4129
+#, fuzzy
 msgid "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"Bucket\"]/@name"
 msgstr "Eimer"
 
@@ -5043,11 +5181,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4135
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[@req=\"fleshmaker_scan_bucket\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4141
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_UNIQUE\"]/choice[84]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -5068,6 +5208,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4159
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_soldier\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5083,6 +5224,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4173
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_mfk\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5098,6 +5240,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4187
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_legion\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5113,6 +5256,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4201
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_pyrolegion\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5128,6 +5272,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4215
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_technician\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5143,6 +5288,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4229
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_angel\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5158,6 +5304,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4243
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_defender\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5173,6 +5320,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4257
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_peacekeeper\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5188,6 +5336,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4271
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_martyr\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5218,6 +5367,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4299
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_praetor\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5233,6 +5383,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4313
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_cultivator\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5248,6 +5399,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4327
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_suzerain\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5263,6 +5415,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4341
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_warlord\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5278,6 +5431,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4355
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_bishop\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5293,6 +5447,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4369
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_crusader\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5308,6 +5463,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4383
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_paladin\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5323,6 +5479,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4397
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_sentinel\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5338,6 +5495,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4411
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_radiant\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5353,6 +5511,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4425
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_ampere\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5368,6 +5527,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4439
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_saboteur\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5383,6 +5543,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4453
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_knight\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5398,6 +5559,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4467
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_alphaphantom\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5413,6 +5575,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4481
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_alphagoul\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5428,6 +5591,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4495
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_alphamare\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5443,6 +5607,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4509
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_alphawraith\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5458,6 +5623,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4523
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_welder\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5473,6 +5639,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4537
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_royalcognitive\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5488,6 +5655,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4551
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_royalobelisk\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5503,11 +5671,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4565
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[@req=\"fleshmaker_scan_harpysiren\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4571
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_ELITE\"]/choice[31]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -5528,6 +5698,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4587
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_human\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5543,6 +5714,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4601
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_medic\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5558,6 +5730,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4615
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_engineer\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5573,6 +5746,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4629
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_rebel\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5588,6 +5762,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4643
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_medicrebel\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5603,6 +5778,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4657
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_engi\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5618,6 +5794,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4671
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_separatist\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5633,6 +5810,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4685
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_zoltan\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5648,6 +5826,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4699
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_monk\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5663,6 +5842,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4713
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_devotee\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5678,6 +5858,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4727
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_osmian\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5693,6 +5874,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4741
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_orchid\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5708,6 +5890,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4755
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_orchid_caretaker\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5723,6 +5906,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4769
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_vampweed\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5738,6 +5922,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4783
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_shell\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5753,6 +5938,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4797
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_scientist\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5768,6 +5954,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4811
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_mechanic\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5783,6 +5970,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4825
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_guardian\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5798,6 +5986,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4839
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_mantis\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5813,6 +6002,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4853
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scaneemantis\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5828,6 +6018,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4867
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_rockman\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5843,6 +6034,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4881
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_outcast\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5858,6 +6050,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4895
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_commando\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5873,6 +6066,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4909
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_cultist\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5888,6 +6082,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4923
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_crystal\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5903,6 +6098,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4937
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_liberator\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5918,6 +6114,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4951
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_slug\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5933,6 +6130,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4965
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_hektar\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5948,6 +6146,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4979
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_clansman\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5963,6 +6162,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:4993
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_leech\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5978,6 +6178,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5007
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_siren\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -5993,6 +6194,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5021
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_phantom\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6008,6 +6210,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5035
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_goul\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6023,6 +6226,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5049
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_mare\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6038,6 +6242,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5063
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_wraith\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6053,6 +6258,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5077
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_lanius\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6068,6 +6274,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5091
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_augmented\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6083,6 +6290,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5105
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_spider\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6098,6 +6306,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5119
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_pony\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6113,6 +6322,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5133
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_lizard\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6128,6 +6338,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5147
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_cognitive\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6143,6 +6354,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5161
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_obelisk\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6158,6 +6370,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5175
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_morph\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6173,6 +6386,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5189
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_technopath\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6188,11 +6402,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5203
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[@req=\"fleshmaker_scan_malformed\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5209
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_GENERIC\"]/choice[46]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -6213,6 +6429,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5225
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_golden_diamond\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6228,6 +6445,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5239
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_adamantine_diamond\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6243,6 +6461,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5253
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_copper_diamond\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6258,6 +6477,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5267
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_goldenoperator\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6273,6 +6493,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5281
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_adamantineoperator\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6288,6 +6509,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5295
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_copperoperator\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6303,6 +6525,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5309
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_commonwealth\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6318,6 +6541,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5323
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_avatarproto\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6333,6 +6557,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5337
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_experimentalcognitive\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6348,6 +6573,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5351
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_enhanced\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6363,6 +6589,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5365
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_goldenlanius\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6378,6 +6605,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5379
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_copperlanius\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6393,6 +6621,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5393
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_adamantinelanius\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6408,6 +6637,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5407
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_withered\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6428,6 +6658,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5421
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_mantisqueen\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6438,6 +6669,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5429
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_revenantslimer\"]/event/crewMember[@name=\"Slimer\"]/@name"
 msgstr "Slimer"
@@ -6448,6 +6680,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5435
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_revenantslimer\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6467,6 +6700,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5449
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_revenantphys\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6486,6 +6720,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5463
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_revenantcleo\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6505,6 +6740,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5477
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_revenantvin\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6524,6 +6760,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5491
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_revenantzulu\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6544,6 +6781,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5505
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_revenantaleenor\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6554,6 +6792,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5513
+#, fuzzy
 msgid "data/events_fr_special_fleshmaker.xml$//crewMember[@name=\"G\"]/@name"
 msgstr "G"
 
@@ -6563,6 +6802,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5519
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_revenantg\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6618,6 +6858,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5561
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_snowman\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6633,6 +6874,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5575
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_lavaman\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6652,6 +6894,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5589
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_chaos_revenantpok\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6672,6 +6915,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5603
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_chaos_revenantcharror\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6691,6 +6935,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5617
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_chaos_revenantleo\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6710,6 +6955,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5631
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_chaos_revenantsearak\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6730,6 +6976,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5645
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_watcher\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6750,6 +6997,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5659
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_augustus\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6769,6 +7017,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5673
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_sally\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6790,6 +7039,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5687
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_prince\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6810,6 +7060,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5701
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_tririac\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6825,6 +7076,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5715
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_aiavatar\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6840,6 +7092,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5729
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_errorman\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6860,6 +7113,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5743
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_legionleah\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6875,6 +7129,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5757
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_spherax\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6895,6 +7150,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5771
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_bilvan\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6915,6 +7171,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5785
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_collector\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6934,6 +7191,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5799
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_cylvan\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6954,6 +7212,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5813
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_y\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6974,6 +7233,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5827
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_deviser\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -6989,6 +7249,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5841
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_necromantic_cognitive\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7004,6 +7265,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:5855
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[@req=\"fleshmaker_scan_absolute_cognitive\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7200,6 +7462,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:6002
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_CREATE_SPECIAL\"]/choice[57]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -7220,6 +7483,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:6026
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_FUEL\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7235,6 +7499,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:6040
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_FUEL\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7250,6 +7515,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:6054
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_FUEL\"]/choice[3]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7265,6 +7531,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:6068
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_FUEL\"]/choice[4]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7280,6 +7547,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:6082
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_FUEL\"]/choice[5]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7295,6 +7563,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:6096
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_FUEL\"]/choice[6]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7310,6 +7579,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:6110
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_FUEL\"]/choice[7]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7325,6 +7595,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:6124
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_FUEL\"]/choice[8]/event/choice/text"
 msgstr "Fortfahren..."
@@ -7340,11 +7611,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_fr_special_fleshmaker.xml:6138
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_FUEL\"]/choice[9]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_fr_special_fleshmaker.xml:6144
+#, fuzzy
 msgid ""
 "data/events_fr_special_fleshmaker.xml$//event[@name=\"FR_FLESH_MAKER_FUEL\"]/choice[10]/text"
 msgstr "Doch nicht, tue etwas anderes."
