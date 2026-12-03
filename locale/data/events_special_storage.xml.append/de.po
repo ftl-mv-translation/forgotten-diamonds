@@ -4,6 +4,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-07 16:18+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"Language-Team: German <https://weblate.hyperq.be/projects/forgotten-diamonds/"
+"dataevents_special_storagexmlappend/de/>\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_special_storage.xml.append:16
 msgid ""
@@ -33,11 +40,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:42
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_STORAGE_CHECK_CREW_GOLDEN_LANIUS\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:48
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_STORAGE_CHECK_CREW_GOLDEN_LANIUS\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -58,11 +67,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:74
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_STORAGE_CHECK_CREW_GOLDEN_LANIUS_2\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:80
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_STORAGE_CHECK_CREW_GOLDEN_LANIUS_2\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -108,16 +119,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:123
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_MORPH_TRANSFORM_INTO_DIAMOND\"]/choice[1]/event/text"
 msgstr "Dein Morph verwandelt sich in eine neue Gestalt."
 
 #: src-en/data/events_special_storage.xml.append:126
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_MORPH_TRANSFORM_INTO_DIAMOND\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:134
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_MORPH_TRANSFORM_INTO_DIAMOND\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -138,11 +152,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:150
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_MORPH_TRANSFORM_INTO_OPERATOR\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:158
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_MORPH_TRANSFORM_INTO_OPERATOR\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -158,16 +174,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:171
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_MORPH_TRANSFORM_OUT_DIAMOND\"]/choice[1]/event/text"
 msgstr "Dein Morph nimmt seine originale Form wieder an."
 
 #: src-en/data/events_special_storage.xml.append:174
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_MORPH_TRANSFORM_OUT_DIAMOND\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:182
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_MORPH_TRANSFORM_OUT_DIAMOND\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -188,11 +207,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:198
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_MORPH_TRANSFORM_OUT_OPERATOR\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:206
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_MORPH_TRANSFORM_OUT_OPERATOR\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -242,6 +263,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:274
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_AUG_FR_ALLOY_SHIELD\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -262,6 +284,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:288
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_AUG_FR_TINKERERS_SHIELD\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -277,6 +300,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:300
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_AUG_FR_TINKERERS_SHIELD\"]/choice[@req=\"FR_BLUELIST_COPPER_DRONES_INCOMPLETE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -292,16 +316,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:312
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_AUG_FR_TINKERERS_SHIELD\"]/choice[3]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:320
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_AUG_FR_TINKERERS_SHIELD\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht, tue etwas anderes."
 
 #: src-en/data/events_special_storage.xml.append:326
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_AUG_FR_GOLDEN_SHIELD\"]/text"
 msgstr "Was willst du machen?"
@@ -317,6 +344,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:332
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_AUG_FR_GOLDEN_SHIELD\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -332,6 +360,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:344
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_AUG_FR_GOLDEN_SHIELD\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -349,6 +378,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:356
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_AUG_FR_GOLDEN_SHIELD\"]/choice[@req=\"FR_BLUELIST_GOLDEN_WEAPONS_INCOMPLETE\""
 " and not(@lvl)]/event/choice/text"
@@ -371,6 +401,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:372
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_AUG_FR_GOLDEN_SHIELD\"]/choice[@req=\"FR_BLUELIST_GOLDEN_SHIELD_INCOMEPLETE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -386,6 +417,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:388
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_AUG_FR_GOLDEN_SHIELD\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -406,6 +438,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:404
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_CRAFT\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -421,6 +454,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:418
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_CRAFT\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -436,6 +470,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:432
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_CRAFT\"]/choice[3]/event/choice/text"
 msgstr "Fortfahren..."
@@ -451,11 +486,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:446
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_CRAFT\"]/choice[4]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:452
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_CRAFT\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -471,11 +508,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:468
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_WEAPON_UPGRADE\"]/choice[@req=\"FR_GOLDEN_BEAM_1\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:471
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_WEAPON_UPGRADE\"]/choice[@req=\"FR_GOLDEN_BEAM_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -486,11 +525,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:483
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_WEAPON_UPGRADE\"]/choice[@req=\"FR_GOLDEN_BEAM_2\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:486
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_WEAPON_UPGRADE\"]/choice[@req=\"FR_GOLDEN_BEAM_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -501,11 +542,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:498
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_WEAPON_UPGRADE\"]/choice[@req=\"FR_GOLDEN_ION_1\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:501
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_WEAPON_UPGRADE\"]/choice[@req=\"FR_GOLDEN_ION_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -516,11 +559,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:513
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_WEAPON_UPGRADE\"]/choice[@req=\"FR_GOLDEN_ION_2\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:516
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_WEAPON_UPGRADE\"]/choice[@req=\"FR_GOLDEN_ION_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -531,11 +576,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:528
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_WEAPON_UPGRADE\"]/choice[@req=\"FR_GOLDEN_LASER_1\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:531
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_WEAPON_UPGRADE\"]/choice[@req=\"FR_GOLDEN_LASER_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -546,11 +593,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:543
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_WEAPON_UPGRADE\"]/choice[@req=\"FR_GOLDEN_LASER_2\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:546
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_WEAPON_UPGRADE\"]/choice[@req=\"FR_GOLDEN_LASER_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -561,11 +610,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:558
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_WEAPON_UPGRADE\"]/choice[@req=\"FR_GOLDEN_BOMB_1\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:561
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_WEAPON_UPGRADE\"]/choice[@req=\"FR_GOLDEN_BOMB_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -576,16 +627,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:573
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_WEAPON_UPGRADE\"]/choice[@req=\"FR_GOLDEN_BOMB_2\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:576
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_WEAPON_UPGRADE\"]/choice[@req=\"FR_GOLDEN_BOMB_2\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:582
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_WEAPON_UPGRADE\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -601,6 +655,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:594
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_1\"]/event/text"
 msgstr "Du beginnst das Upgrade..."
@@ -611,11 +666,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:602
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_1\"]/event/choice/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:605
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_1\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -626,6 +683,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:615
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_2\"]/event/text"
 msgstr "Du beginnst das Upgrade..."
@@ -636,11 +694,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:623
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_2\"]/event/choice/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:626
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_2\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -651,6 +711,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:636
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_3\"]/event/text"
 msgstr "Du beginnst das Upgrade..."
@@ -661,11 +722,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:644
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_3\"]/event/choice/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:647
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_3\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -676,6 +739,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:657
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_4\"]/event/text"
 msgstr "Du beginnst das Upgrade..."
@@ -686,11 +750,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:665
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_4\"]/event/choice/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:668
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_4\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -701,6 +767,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:678
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_5\"]/event/text"
 msgstr "Du beginnst das Upgrade..."
@@ -711,11 +778,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:686
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_5\"]/event/choice/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:689
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_5\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -726,6 +795,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:699
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_6\"]/event/text"
 msgstr "Du beginnst das Upgrade..."
@@ -736,11 +806,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:707
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_6\"]/event/choice/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:710
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_6\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -751,6 +823,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:720
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_7\"]/event/text"
 msgstr "Du beginnst das Upgrade..."
@@ -761,11 +834,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:728
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_7\"]/event/choice/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:731
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_7\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -776,6 +851,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:741
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_8\"]/event/text"
 msgstr "Du beginnst das Upgrade..."
@@ -786,11 +862,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:749
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_8\"]/event/choice/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:752
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_8\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -801,6 +879,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:762
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_9\"]/event/text"
 msgstr "Du beginnst das Upgrade..."
@@ -811,11 +890,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:770
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_9\"]/event/choice/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:773
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_9\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -826,6 +907,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:783
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_10\"]/event/text"
 msgstr "Du beginnst das Upgrade..."
@@ -836,16 +918,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:791
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_10\"]/event/choice/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:794
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"FR_GOLDEN_SHIELD_10\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:802
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_ES_UPGRADE\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -866,6 +951,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:823
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_CONVERT\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -881,6 +967,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:838
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_CONVERT\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -896,6 +983,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:853
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_CONVERT\"]/choice[3]/event/choice/text"
 msgstr "Fortfahren..."
@@ -911,6 +999,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:868
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_CONVERT\"]/choice[4]/event/choice/text"
 msgstr "Fortfahren..."
@@ -926,6 +1015,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:883
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_CONVERT\"]/choice[5]/event/choice/text"
 msgstr "Fortfahren..."
@@ -941,6 +1031,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:898
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_CONVERT\"]/choice[6]/event/choice/text"
 msgstr "Fortfahren..."
@@ -956,6 +1047,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:913
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_CONVERT\"]/choice[7]/event/choice/text"
 msgstr "Fortfahren..."
@@ -971,6 +1063,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:928
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_CONVERT\"]/choice[8]/event/choice/text"
 msgstr "Fortfahren..."
@@ -986,11 +1079,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:943
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_CONVERT\"]/choice[9]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:949
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_GOLDEN_SHIELD_CONVERT\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -1006,11 +1101,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:967
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_LASER\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:970
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_LASER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1021,11 +1118,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:982
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_LASER_2\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:985
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_LASER_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1036,11 +1135,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:997
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_LASER_3\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:1000
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_LASER_3\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1051,11 +1152,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1012
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_BEAM\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:1015
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_BEAM\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1066,11 +1169,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1027
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_BEAM_2\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:1030
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_BEAM_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1081,11 +1186,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1042
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_BEAM_3\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:1045
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_BEAM_3\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1096,11 +1203,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1057
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_MISSILE\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:1060
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_MISSILE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1111,11 +1220,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1072
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_ION\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:1075
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_ION\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1126,11 +1237,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1087
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_ION_2\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:1090
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_ION_2\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1141,11 +1254,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1102
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_ION_3\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:1105
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_COMBAT_ION_3\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1156,16 +1271,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1117
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_BOARDING_DRONE\"]/event/text"
 msgstr "Erfolgreich!"
 
 #: src-en/data/events_special_storage.xml.append:1120
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"FR_COPPER_BOARDING_DRONE\"]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1126
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_UPGRADE\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -1186,6 +1304,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1142
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CRAFT\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1201,6 +1320,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1156
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CRAFT\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1216,6 +1336,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1170
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CRAFT\"]/choice[3]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1231,6 +1352,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1184
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CRAFT\"]/choice[4]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1246,6 +1368,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1198
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CRAFT\"]/choice[5]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1261,6 +1384,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1212
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CRAFT\"]/choice[6]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1276,11 +1400,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1226
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CRAFT\"]/choice[7]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1232
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CRAFT\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -1301,6 +1427,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1248
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CONVERT\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1316,6 +1443,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1262
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CONVERT\"]/choice[2]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1331,6 +1459,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1276
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CONVERT\"]/choice[3]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1346,6 +1475,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1290
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CONVERT\"]/choice[4]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1361,6 +1491,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1304
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CONVERT\"]/choice[5]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1376,6 +1507,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1318
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CONVERT\"]/choice[6]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1391,6 +1523,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1332
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CONVERT\"]/choice[7]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1406,6 +1539,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1346
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CONVERT\"]/choice[8]/event/choice/text"
 msgstr "Fortfahren..."
@@ -1421,11 +1555,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1360
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CONVERT\"]/choice[9]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1366
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FR_TINKERERS_SHIELD_CONVERT\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht, tue etwas anderes."
@@ -1498,6 +1634,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1436
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_DIAMOND\"]/choice[11]/text"
 msgstr "Zurückgehen."
@@ -1513,16 +1650,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1449
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_DIAMOND_FISTITUDE\"]/choice[1]/event/text"
 msgstr "Du installierst die Modifikation."
 
 #: src-en/data/events_special_storage.xml.append:1454
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_DIAMOND_FISTITUDE\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1460
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_DIAMOND_FISTITUDE\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht."
@@ -1538,16 +1678,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1476
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_DIAMOND_SYSTEMIC\"]/choice[1]/event/text"
 msgstr "Du installierst die Modifikation."
 
 #: src-en/data/events_special_storage.xml.append:1482
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_DIAMOND_SYSTEMIC\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1488
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_DIAMOND_SYSTEMIC\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht."
@@ -1563,16 +1706,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1504
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_DIAMOND_NOXIOUS\"]/choice[1]/event/text"
 msgstr "Du installierst die Modifikation."
 
 #: src-en/data/events_special_storage.xml.append:1509
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_DIAMOND_NOXIOUS\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1515
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_DIAMOND_NOXIOUS\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht."
@@ -1633,6 +1779,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1569
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_OPERATOR\"]/choice[11]/text"
 msgstr "Zurückgehen."
@@ -1648,16 +1795,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1582
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_OPERATOR_PACIFISM_PROTOCOLS\"]/choice[1]/event/text"
 msgstr "Du installierst die Modifikation."
 
 #: src-en/data/events_special_storage.xml.append:1587
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_OPERATOR_PACIFISM_PROTOCOLS\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1593
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_OPERATOR_PACIFISM_PROTOCOLS\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht."
@@ -1673,16 +1823,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1609
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_OPERATOR_BIO_PROTOCOLS\"]/choice[1]/event/text"
 msgstr "Du installierst die Modifikation."
 
 #: src-en/data/events_special_storage.xml.append:1615
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_OPERATOR_BIO_PROTOCOLS\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1621
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_OPERATOR_BIO_PROTOCOLS\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht."
@@ -1698,16 +1851,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1637
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_OPERATOR_BEACON_PROTOCOLS\"]/choice[1]/event/text"
 msgstr "Du installierst die Modifikation."
 
 #: src-en/data/events_special_storage.xml.append:1642
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_OPERATOR_BEACON_PROTOCOLS\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1648
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_FR_OPERATOR_BEACON_PROTOCOLS\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht."
