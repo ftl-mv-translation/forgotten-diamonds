@@ -4,6 +4,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-07 16:18+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"Language-Team: German <https://weblate.hyperq.be/projects/forgotten-diamonds/"
+"dataevents_special_multiversexmlappend/de/>\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_special_multiverse.xml.append:63
 msgid ""
@@ -11,6 +18,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:67
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MV_TRAVELER_BOSS_GOLDEN_DIAMOND_NORMAL\"]/choice/text"
 msgstr "Fortfahren..."
@@ -32,6 +40,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:76
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MV_TRAVELER_BOSS_GOLDEN_DIAMOND_NORMAL\"]/choice/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -47,6 +56,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:91
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MV_TRAVELER_BOSS_GOLDEN_DIAMOND_NORMAL\"]/choice/event/choice[@req=\"JUDGE_BOON_RENEGADE\"]/text"
 msgstr "Nutze deinen Segen um dem Kampf auszuweichen."
@@ -67,6 +77,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:108
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MV_TRAVELER_BOSS_GOLDEN_DIAMOND_CHALLENGE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -88,6 +99,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:117
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MV_TRAVELER_BOSS_GOLDEN_DIAMOND_CHALLENGE\"]/choice/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -103,6 +115,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:132
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MV_TRAVELER_BOSS_GOLDEN_DIAMOND_CHALLENGE\"]/choice/event/choice[@req=\"JUDGE_BOON_RENEGADE\"]/text"
 msgstr "Nutze deinen Segen um dem Kampf auszuweichen."
@@ -113,6 +126,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:144
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MV_TRAVELER_BOSS_GOLDEN_DIAMOND_EXTREME\"]/choice/text"
 msgstr "Fortfahren..."
@@ -134,11 +148,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:153
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MV_TRAVELER_BOSS_GOLDEN_DIAMOND_EXTREME\"]/choice/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_multiverse.xml.append:172
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MV_TRAVELER_BOSS_GOLDEN_DIAMOND_EXTREME\"]/choice/event/choice[@req=\"JUDGE_BOON_RENEGADE\"]/text"
 msgstr "Nutze deinen Segen um dem Kampf auszuweichen."
@@ -149,6 +165,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:184
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MV_TRAVELER_BOSS_GOLDEN_DIAMOND_CHAOS\"]/choice/text"
 msgstr "Fortfahren..."
@@ -170,6 +187,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:193
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MV_TRAVELER_BOSS_GOLDEN_DIAMOND_CHAOS\"]/choice/event/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -181,11 +199,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:214
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MV_TRAVELER_BOSS_GOLDEN_DIAMOND_CHAOS\"]/choice/event/choice[@req=\"JUDGE_BOON_RENEGADE\"]/text"
 msgstr "Nutze deinen Segen um dem Kampf auszuweichen."
 
 #: src-en/data/events_special_multiverse.xml.append:222
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MTBOSS_GOLDEN_DIAMOND_DESTROYED\"]/text"
 msgstr ""
@@ -193,6 +213,7 @@ msgstr ""
 "Güter, welche du dir nun nehmen kannst."
 
 #: src-en/data/events_special_multiverse.xml.append:226
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MTBOSS_GOLDEN_DIAMOND_DESTROYED\"]/choice/text"
 msgstr "Fortfahren..."
@@ -203,6 +224,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:240
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MTBOSS_GOLDEN_DIAMOND_DEADCREW\"]/text"
 msgstr ""
@@ -210,6 +232,7 @@ msgstr ""
 "Schrott und Güter, welche du dir nun nehmen kannst."
 
 #: src-en/data/events_special_multiverse.xml.append:244
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MTBOSS_GOLDEN_DIAMOND_DEADCREW\"]/choice/text"
 msgstr "Fortfahren..."
@@ -220,6 +243,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:257
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MTBOSS_GOLDEN_DIAMOND_DESTROYED_CHAOS\"]/text"
 msgstr ""
@@ -227,6 +251,7 @@ msgstr ""
 "Güter, welche du dir nun nehmen kannst."
 
 #: src-en/data/events_special_multiverse.xml.append:261
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MTBOSS_GOLDEN_DIAMOND_DESTROYED_CHAOS\"]/choice/text"
 msgstr "Fortfahren..."
@@ -237,6 +262,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:275
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MTBOSS_GOLDEN_DIAMOND_DEADCREW_CHAOS\"]/text"
 msgstr ""
@@ -244,6 +270,7 @@ msgstr ""
 "Schrott und Güter, welche du dir nun nehmen kannst."
 
 #: src-en/data/events_special_multiverse.xml.append:279
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//event[@name=\"FR_MTBOSS_GOLDEN_DIAMOND_DEADCREW_CHAOS\"]/choice/text"
 msgstr "Fortfahren..."
@@ -266,6 +293,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:305
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ZOLTAN\"]/mod-"
 "append:choice[1]/event/choice/text"
@@ -284,6 +312,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:317
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ZOLTAN\"]/mod-"
 "append:choice[2]/event/choice/text"
@@ -302,6 +331,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:329
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ZOLTAN\"]/mod-"
 "append:choice[3]/event/choice/text"
@@ -320,6 +350,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:344
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ROCKMAN_REAL\"]/mod-"
 "append:choice[1]/event/choice/text"
@@ -338,6 +369,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:356
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ROCKMAN_REAL\"]/mod-"
 "append:choice[2]/event/choice/text"
@@ -356,6 +388,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_multiverse.xml.append:368
+#, fuzzy
 msgid ""
 "data/events_special_multiverse.xml.append$//mod:findName[@name=\"THE_JUDGES_ROCKMAN_REAL\"]/mod-"
 "append:choice[3]/event/choice/text"
